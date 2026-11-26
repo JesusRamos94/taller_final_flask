@@ -1,0 +1,111 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ----- Menu principal ----- */
+body.menu {
+    background-color: #f0f0f0;
+}
+
+.contenedor-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: calc(100vh - 40px);
+}
+
+.boton-menu {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.boton-menu:hover {
+    opacity: 0.85;
+}
+
+.morado {
+    background-color: #b00eb0;
+}
+
+.verde {
+    background-color: #8bc820;
+}
+
+/* ----- Formularios ----- */
+.caja {
+    background-color: white;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    text-align: center;
+    color: #555;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 20px;
+    margin: 15px auto;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.resultado p,
+p.resultado {
+    color: #000;
+    font-size: 16px;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+
+.volver {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #007bff;
+}
